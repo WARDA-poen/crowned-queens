@@ -1,24 +1,28 @@
-Part-1
-WEDE5020 part1
+# Crowned Queens - POE
 
-Crowned Queens Website
-What is this?
-This is my Part 1 of my web development POE. I'm building a site for Crowned Queens, a small business that handles "everything hair." The goal is to show that every woman's hair is her crown.
+* **Module Code:** WEDE5020
+* **Assignment:** Part 3 
+* **Student Number:** ST10517336
 
-Project Purpose
-The purpose of this site is to give a home to a business that specializes in:
+---
 
-All Hair Types: Wigs, natural hair, braids, and short cuts.
-All Services: From basic washes and blowouts to specialized treatments.
-Inclusivity: Representing women of all colors and textures, all wearing golden crowns.
-Technical Requirements (For Marks)
-I am currently using Visual Studio Code to build this. For this stage of the assignment, I have focused on:
+## Part 3 Change Log 
 
-HTML Structure: Using proper tags like <header>, <main>, <table>, and <footer> etc.
-Media Integration: Successfully adding images and a custom logo to the page.
-Tables: A full service/product menu to show I can organize data in HTML.
-Git/GitHub: Showing I can push my code from my local machine to a repository.
-Current Progress
-Right now, this is HTML only. I'm focusing on the raw content and layout. CSS styling (colors, fonts, positioning) will be added in the next part of the course.
+###  Feedback Resolution:
+>  Stripped muddy inline background attributes directly from individual markup pages. Migrated global page layout color spaces into structured hex rulesets via external `#1a1a1a` premium carbon layers contrasted with luxury `#d4af37` gold properties. Removed obsolete styling structures and raw `<br>` elements in favor of flexible margin parameters.
 
-Course: WEDE5020 Tools: VS Code, HTML5, GitHub
+###  Code Enhancement :
+| Operational File  | Structural Upgrade  | Rubric Constraint Validated |
+| :--- | :--- | :--- |
+| `index.html` | Optimized metadata headers, removed inline color statements, and normalized typography tags. | Visual Design Cleanliness |
+| `services.html` | Restructured nested menu tables to utilize modern design variables. | Clean Data Rendering Layouts |
+| `enquiry.html` | Generated a calculation system module capturing interactive mobile styling quotes. | Dynamic Content & Calculation |
+| `contact.html` | Integrated custom form fields alongside map radius controls. | Advanced Form Handling & Interactive Map Canvas |
+| `script.js` | Built a logic engine handles validation pipelines, background timeouts, and map viewport coordinates. | Custom Client-Side Operations Code |
+| `styles.css` | Implemented uniform responsive layouts using Flexbox models, custom buttons, and elegant hover transforms. | Visual Identity Overhaul |
+
+---
+
+## References
+* Crowned Queens, 2026. *Mobile Stylist Operational Frameworks and Visual Assets Portfolio Rulesets*. Johannesburg: Crowned Queens Digital Repository. Available at: <https://www.crownedqueens.co.za/milestone> [Accessed 18 June 2026].
+* Flanagan, D., 2020. *JavaScript: The Definitive Guide: Master the World's Most Used Programming Language*. 7th ed. Sebastopol: O'Reilly Media.
