@@ -1,35 +1,47 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home Page</title>
+    <meta name="description" content="Welcome to Crowned Queens - The ultimate mobile royal hair treatment experience brought straight to your doorstep.">
+    <meta name="keywords" content="luxury hair salon, braids, wig install, house calls hair">
+    <title>Home | Crowned Queens</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body style="background-color: rgb(90, 66, 30);">
-    <!--This is my header it must stay the same on all pages-->
+<body>
+
     <header>
-        <nav>
-            <h2><img src="Images/logo.jpg" alt="Crowned Queens gold logo with elegant script and crown design" width="150px"></h2>
-<hr>
-            <a href="index.html" target="_blank" style="color: black;">Home</a>
-            <a href="about.html" target="_blank" style="color: black;">About Us</a>
-            <a href="services.html" target="_blank" style="color: black;">Services</a>
-            <a href="gallery.html" target="_blank" style="color: black;">Gallery</a>
-            <a href="contact.html" target="_blank" style="color: black;">Contact Us</a>
-<hr>
+        <nav class="nav-container">
+            <div class="logo-area">
+                <img src="Images/logo.jpg" alt="Crowned Queens gold logo with elegant script and crown design">
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="enquiry.html">Mobile Enquiry</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
         </nav>
     </header>
-    <main>
-        <h1 style="text-align: center;font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif">Welcome to <span>Crowned Queens</span></h1>
-        <Center><img src="Images/home.jpg" alt="Hair salon showcasing braids, wigs,short hairtyles, and professional hair care products in a luxurygold-theme setting" width="650px"></Center>
-        <p style="text-align: center; font-size: x-large;font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">The home of Royalty</p>
-        <p style="text-align: center; font-size: larger;font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">Are you ready for your royal experience?</p>
+
+    <main class="content-wrapper">
+        <h1 class="brand-heading">Welcome to <span>Crowned Queens</span></h1>
+        
+        <div class="hero-image-container">
+            <img src="Images/home.jpg" alt="Hair salon showcasing braids, wigs, short hairstyles, and professional hair care products in a luxury gold-themed setting">
+        </div>
+        
+        <p class="tagline-text">The home of Royalty</p>
+        <p class="sub-tagline-text">Are you ready for your royal experience?</p>
     </main>
-<!--This is my footer it must stay the same on all pages-->
-    <footer style="text-align: center; text-underline-position: below; bottom:0; width: 100%;">
-      <hr>
-      <p>&copy; Copyrights Crowned Queens</p>
+
+    <footer>
+        <p>&copy; 2026 Copyrights Crowned Queens. All Rights Reserved.</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

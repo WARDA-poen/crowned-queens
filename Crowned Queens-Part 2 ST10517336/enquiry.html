@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Calculate and enquire about custom mobile house call styling rates and immediate scheduling parameters.">
+    <title>Mobile Service Enquiry | Crowned Queens</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav class="nav-container">
+            <div class="logo-area">
+                <img src="Images/logo.jpg" alt="Crowned Queens gold logo with elegant script and crown design">
+            </div>
+            <div class="nav-links">
+                 <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="enquiry.html">Mobile Enquiry</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="content-wrapper">
+        <h2 class="section-title">Calculate Travel & Service Estimation</h2>
+        <p class="section-desc">We operate exclusively via mobile house calls until our physical boutique expansion! Check costs instantly below.</p>
+        
+        <div class="form-card">
+            <form id="enquiryForm" novalidate>
+                <div class="form-field-group">
+                    <label for="clientName">Full Name</label>
+                    <input type="text" id="clientName" placeholder="Enter your name">
+                    <span class="field-error-hint" id="nameError">Please provide your full name.</span>
+                </div>
+
+                <div class="form-field-group">
+                    <label for="serviceType">Select Desired Styling Treatment</label>
+                    <select id="serviceType">
+                        <option value="">-- Choose a mobile treatment --</option>
+                        <option value="braids" data-price="550">Premium Box Braids (House Call) - R550</option>
+                        <option value="wig" data-price="950">Wig Customization & Install (House Call) - R950</option>
+                        <option value="care" data-price="400">Natural Hair Therapy Treatment - R400</option>
+                    </select>
+                    <span class="field-error-hint" id="serviceError">Please select a hair service option.</span>
+                </div>
+
+                <button type="submit" class="cta-button">Calculate House-Call Rate</button>
+            </form>
+
+            <div id="enquiryResultBox" class="realtime-status-banner"></div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Copyrights Crowned Queens. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

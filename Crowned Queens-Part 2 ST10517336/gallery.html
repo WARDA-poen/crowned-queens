@@ -3,31 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gallery</title>
+    <meta name="description" content="Browse our creative gallery showcasing flawless client braids, custom wig installs, and protective styles.">
+    <title>Gallery | Crowned Queens</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body style="background-color: rgb(90, 66, 30);">
-    <!--This is my header it must stay the same on all pages-->
+<body>
+
     <header>
-        <nav>
-            <h2><img src="Images/logo.jpg" alt="Crowned Queens gold logo with elegant script and crown design" width="150px"></h2>
-<hr>
-           <a href="index.html" target="_blank" style="color: black;">Home</a>
-            <a href="about.html" target="_blank" style="color: black;">About Us</a>
-            <a href="services.html" target="_blank" style="color: black;">Services</a>
-            <a href="gallery.html" target="_blank" style="color: black;">Gallery</a>
-            <a href="contact.html" target="_blank" style="color: black;">Contact Us</a>
-<hr>
+        <nav class="nav-container">
+            <div class="logo-area">
+                <img src="Images/logo.jpg" alt="Crowned Queens gold logo with elegant script and crown design">
+            </div>
+            <div class="nav-links">
+                 <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="enquiry.html">Mobile Enquiry</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
         </nav>
     </header>
-    <main>
-        <h1 style="text-align: center; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;">Peep into our services</h1>
-      <center><h1><img src="Images/Gallery.png" alt="collection of haistyles, including straight black hair, blonde waves, blow drying, curling styles, hair washing, short haircuts, and braided hair" width="600px"</h1></center>
+
+    <main class="content-wrapper">
+        <h2 class="section-title">Peep Into Our Royal Results</h2>
+        
+        <div class="interactive-gallery-grid">
+            <div class="gallery-frame-item">
+                <img src="Images/Gallery.png" alt="Collection of hairstyles, including straight black hair, blonde waves, blow drying, curling styles, hair washing, short haircuts, and braided hair">
+            </div>
+        </div>
     </main>
-<!--This is my footer it must stay the same on all pages-->
-    <footer style="text-align: center;">
-      <hr>
-      <p>&copy; Copyrights Crowned Queens</p>
+
+    <footer>
+        <p>&copy; 2026 Copyrights Crowned Queens. All Rights Reserved.</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>

@@ -3,45 +3,80 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us</title>
+    <meta name="description" content="Reach out to the support line at Crowned Queens via general query or asynchronous communication streams.">
+    <title>Contact Us | Crowned Queens</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body style="background-color: rgb(90, 66, 30);">
-    <!--This is my header it must stay the same on all pages-->
+<body>
+
     <header>
-        <nav>
-            <h2><img src="Images/logo.jpg" alt="Crowned Queens gold logo with elegant script and crown design" width="150px"></h2>
-<hr>
-            <a href="index.html" target="_blank" style="color: black;">Home</a>
-            <a href="about.html" target="_blank" style="color: black;">About Us</a>
-            <a href="services.html" target="_blank" style="color: black;">Services</a>
-            <a href="gallery.html" target="_blank" style="color: black;">Gallery</a>
-            <a href="contact.html" target="_blank" style="color: black;">Contact Us</a>
-<hr>
+        <nav class="nav-container">
+            <div class="logo-area">
+                <img src="Images/logo.jpg" alt="Crowned Queens gold logo with elegant script and crown design">
+            </div>
+            <div class="nav-links">
+                 <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="enquiry.html">Mobile Enquiry</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
         </nav>
     </header>
-    <main>
-        <h1 style="text-align: center; font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;"> Get in contact with us VIA:</h1>
-        <br>
-        <p style="text-align: center;"><b>Email:</b> warda.poen@icloud.com</p>
-        <p style="text-align: center;"><b>Contact Number:</b> 0671538878</p>
+
+    <main class="content-wrapper">
+        <h2 class="section-title">Get In Touch With Our Team</h2>
+        
+        <div class="contact-details-summary">
+            <p><strong>📧 General Email Support:</strong> warda.poen@icloud.com</p>
+            <p><strong>📞 Direct Call Line:</strong> 067 153 8878</p>
+        </div>
+
+        <div class="form-card">
+            <form id="contactForm" novalidate>
+                <div class="form-field-group">
+                    <label for="contactEmail">Your Active Email Address</label>
+                    <input type="email" id="contactEmail" placeholder="name@domain.com">
+                    <span class="field-error-hint" id="emailError">Please input a structurally valid email format.</span>
+                </div>
+
+                <div class="form-field-group">
+                    <label for="contactMessage">Additional infomation </label>
+                    <textarea id="contactMessage" rows="5" placeholder="Type your detailed message instructions here..."></textarea>
+                    <span class="field-error-hint" id="messageError">Message must have a minimum length of 10 characters.</span>
+                </div>
+
+                <button type="submit" class="cta-button">Send Message </button>
+            </form>
+
+            <div id="contactResultBox" class="realtime-status-banner"></div>
+        </div>
+
+        <div class="map-container-box">
+            <h3>📍 Mobile Radius & Active Coverage Map Zone</h3>
+            <p>View the operating boundaries within which our master stylists make premium house calls.</p>
+            
+            <div class="map-canvas-wrapper">
+                <iframe 
+                    id="locationMapCanvas"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=27.70%2C-26.40%2C28.20%2C-25.90&amp;layer=mapnik&amp;marker=-26.20%2C28.04" 
+                    style="border: 0; width: 100%; height: 100%; border-radius: 4px;"
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+            
+            <div class="map-controls">
+                <button type="button" id="btnZoneA" class="zone-btn">Core Service Zone</button>
+                            </div>
+                    </div>
     </main>
-<!--This is my footer it must stay the same on all pages-->
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-<br>
-    <footer style="text-align: center;">
-      <hr>
-      <p>&copy; Copyrights Crowned Queens</p>
+
+    <footer>
+        <p>&copy; 2026 Copyrights Crowned Queens. All Rights Reserved.</p>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
